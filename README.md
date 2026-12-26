@@ -19,9 +19,9 @@ I build secure web applications and like using machine learning on real problems
 | Project | What it does | Tech |
 |---|---|---|
 | **MFA Payroll Portal** *(coming soon)* | Payroll portal with password and authenticator-app login, step-up verification for bank changes, lockout, backup codes and an audit log. Includes 23 security tests and before/after attack demos. | Python, Flask, Argon2id, TOTP, SQLite, pytest |
-| [**Fruit Spoilage Detection**](https://github.com/KrishamA1/Fruit-Spoilage-Detection-System) | CNN that classifies apples, bananas, oranges and grapes as fresh or rotten (about 97.8% test accuracy), with a Tkinter desktop app using a webcam. Team project. | TensorFlow/Keras, OpenCV, Tkinter |
-| [**Web Scraping**](https://github.com/KrishamA1/Web-Scraping) | Collects article links and metadata (title, author, date, category) from a news site and exports them to CSV. | Requests, BeautifulSoup, pandas |
-| [**Automated PDF Downloader**](https://github.com/KrishamA1/Automated-PDF-Downloader) | Selenium script that finds and downloads every PDF edition from an e-paper site. | Selenium, Python |
+| [**Fruit Spoilage Detection**](https://github.com/KrishamA1/Fruit-Spoilage-Detection-System) | CNN that classifies apples, bananas, oranges and grapes as fresh or rotten (98% accuracy on a 900-image test set), with a Tkinter desktop app using a webcam. Team project. | TensorFlow/Keras, OpenCV, Tkinter |
+| [**Web Scraping**](https://github.com/KrishamA1/Web-Scraping) | Polite news scraper that respects robots.txt, collects article metadata (title, author, date, category) and exports it to CSV. Unit-tested. | Requests, BeautifulSoup, pandas |
+| [**Automated PDF Downloader**](https://github.com/KrishamA1/Automated-PDF-Downloader) | Headless Selenium tool that downloads every PDF linked from a page, checks each file really is a PDF, and skips files it already has. | Selenium, Python |
 
 ### Tools and technologies
 
