@@ -9,7 +9,8 @@ I build secure web applications and like using machine learning on real problems
 
 ### What I work on
 
-- **Threat detection (blue team):** finding attacks in login logs, triaging phishing emails, file integrity monitoring, MITRE ATT&CK mapping
+- **Threat detection (blue team):** SIEM detection engineering, finding attacks in login logs, triaging phishing emails, file integrity monitoring, MITRE ATT&CK mapping
+- **ML for security:** phishing URL classification, spotting data leakage and shortcut learning, explainable models
 - **Application security:** authentication, multi-factor login (TOTP), password hashing (Argon2id), secure session handling
 - **Security testing:** writing attack scripts and automated tests that show a weakness and then show the fix
 - **Machine learning:** CNN image classification with TensorFlow/Keras and OpenCV
@@ -19,6 +20,8 @@ I build secure web applications and like using machine learning on real problems
 
 | Project | What it does | Tech |
 |---|---|---|
+| ⭐ [**Mini-SIEM**](https://github.com/KrishamA1/mini-siem) | A small SIEM that ingests Linux, Windows, web-server, file-integrity and app logs. It runs 15 Sigma-style YAML detection rules (including multi-step sequences) mapped to MITRE ATT&CK, and has a Flask dashboard for alert triage. It traces one attack across every system. | Python, Flask, SQLite, YAML, MITRE ATT&CK |
+| ⭐ [**Phishing URL Classifier**](https://github.com/KrishamA1/phishing-url-classifier) | Explainable ML model trained on 235k URLs. It shows why a 99.7%-accurate model was learning a dataset shortcut, and builds an honest domain-level model instead (AUC 0.905 on unseen domains). Exported as JSON, not pickle. | Python, scikit-learn, NLP n-grams |
 | [**Log Attack Detector**](https://github.com/KrishamA1/log-attack-detector) | Finds brute force, password spraying, botnet attacks and account takeovers in Linux, Windows and web-app login logs. Each finding is mapped to MITRE ATT&CK, with HTML reports. | Python, MITRE ATT&CK |
 | [**Phishing Email Analyser**](https://github.com/KrishamA1/phishing-email-analyser) | Explains why an email is phishing: SPF/DKIM/DMARC results, look-alike domains, hidden links and risky attachments. Exports defanged IOCs. | Python, email security |
 | [**File Integrity Monitor**](https://github.com/KrishamA1/file-integrity-monitor) | Detects added, changed and deleted files with SHA-256. The baseline is HMAC-signed, so attackers can't cover their tracks. | Python, SHA-256, HMAC |
