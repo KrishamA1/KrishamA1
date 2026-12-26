@@ -3,7 +3,7 @@
 **MSc Advanced Cybersecurity student at Cardiff Metropolitan University** with a Bachelor's in Computer Engineering (2025).
 I build secure web applications and like using machine learning on real problems. I'm looking for **cybersecurity and software internships and graduate roles** in the UK.
 
-📍 Cardiff, UK &nbsp;·&nbsp; 📫 [raikrisham@gmail.com](mailto:raikrisham@gmail.com)
+📍 Cardiff, UK &nbsp;·&nbsp; 📫 [raikrisham@gmail.com](mailto:raikrisham@gmail.com) &nbsp;·&nbsp; 🌐 [Portfolio](https://github.com/KrishamA1/portfolio)
 
 ---
 
@@ -20,6 +20,7 @@ I build secure web applications and like using machine learning on real problems
 |---|---|---|
 | **MFA Payroll Portal** *(coming soon)* | Payroll portal with password and authenticator-app login, step-up verification for bank changes, lockout, backup codes and an audit log. Includes 23 security tests and before/after attack demos. | Python, Flask, Argon2id, TOTP, SQLite, pytest |
 | [**Fruit Spoilage Detection**](https://github.com/KrishamA1/Fruit-Spoilage-Detection-System) | CNN that classifies apples, bananas, oranges and grapes as fresh or rotten (98% accuracy on a 900-image test set), with a Tkinter desktop app using a webcam. Team project. | TensorFlow/Keras, OpenCV, Tkinter |
+| [**Async News Scraper**](https://github.com/KrishamA1/async-news-scraper) | Concurrent scraper with a concurrency cap, rate limiting, robots.txt checks and retries. About 4× faster than the synchronous version. | asyncio, aiohttp, pytest |
 | [**Web Scraping**](https://github.com/KrishamA1/Web-Scraping) | Polite news scraper that respects robots.txt, collects article metadata (title, author, date, category) and exports it to CSV. Unit-tested. | Requests, BeautifulSoup, pandas |
 | [**Automated PDF Downloader**](https://github.com/KrishamA1/Automated-PDF-Downloader) | Headless Selenium tool that downloads every PDF linked from a page, checks each file really is a PDF, and skips files it already has. | Selenium, Python |
 
@@ -37,6 +38,11 @@ I build secure web applications and like using machine learning on real problems
 
 - **MSc Advanced Cybersecurity**, Cardiff Metropolitan University *(in progress)*
 - **Bachelor in Computer Engineering**, National College of Engineering, Nepal *(2025)*
+
+### Research
+
+- Co-presented a paper at **ICSET-2024** (NCIT, Nepal)
+- Presented research at **ICT-CEEL 2023** (Khwopa College of Engineering, Nepal)
 
 ### Languages
 
