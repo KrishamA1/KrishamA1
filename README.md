@@ -1,24 +1,43 @@
-<h1 align="center">Hi 👋, I'm Krisham Rai.</h1>
-<h3 align="center">A passionate Computer Engineering Student from Nepal.</h3>
+# Hi, I'm Krisham Rai
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=krishama1&label=Profile%20views&color=0e75b6&style=flat" alt="krishama1" /> </p>
+**MSc Advanced Cybersecurity student at Cardiff Metropolitan University** with a Bachelor's in Computer Engineering (2025).
+I build secure web applications and like using machine learning on real problems. I'm looking for **cybersecurity and software internships and graduate roles** in the UK.
 
-- 🔭 I’m currently working on **Video in Video Steganography using Deep Learning**
+📍 Cardiff, UK &nbsp;·&nbsp; 📫 [raikrisham@gmail.com](mailto:raikrisham@gmail.com)
 
-- 🌱 I’m currently learning **Machine Learning and Deep Learning.**
+---
 
-- 💬 Ask me about **python, ML and DL, HTML, CSS.**
+### What I work on
 
-- 📫 How to reach me **raikrisham@gmail.com**
+- **Application security:** authentication, multi-factor login (TOTP), password hashing (Argon2id), secure session handling
+- **Security testing:** writing attack scripts and automated tests that show a weakness and then show the fix
+- **Machine learning:** CNN image classification with TensorFlow/Keras and OpenCV
+- **Automation:** Python web scraping and browser automation (Requests, BeautifulSoup, Selenium)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/krisham_raee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="krisham_raee" height="30" width="40" /></a>
-</p>
+### Featured projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+| Project | What it does | Tech |
+|---|---|---|
+| **MFA Payroll Portal** *(coming soon)* | Payroll portal with password and authenticator-app login, step-up verification for bank changes, lockout, backup codes and an audit log. Includes 23 security tests and before/after attack demos. | Python, Flask, Argon2id, TOTP, SQLite, pytest |
+| [**Fruit Spoilage Detection**](https://github.com/KrishamA1/Fruit-Spoilage-Detection-System) | CNN that classifies apples, bananas, oranges and grapes as fresh or rotten (about 97.8% test accuracy), with a Tkinter desktop app using a webcam. Team project. | TensorFlow/Keras, OpenCV, Tkinter |
+| [**Web Scraping**](https://github.com/KrishamA1/Web-Scraping) | Collects article links and metadata (title, author, date, category) from a news site and exports them to CSV. | Requests, BeautifulSoup, pandas |
+| [**Automated PDF Downloader**](https://github.com/KrishamA1/Automated-PDF-Downloader) | Selenium script that finds and downloads every PDF edition from an e-paper site. | Selenium, Python |
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=krishama1&show_icons=true&locale=en&layout=compact" alt="krishama1" /></p>
+### Tools and technologies
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=krishama1&" alt="krishama1" /></p>
+**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+
+**Security and web:** ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
+
+**ML and data:** ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+
+**Tools:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
+### Education
+
+- **MSc Advanced Cybersecurity**, Cardiff Metropolitan University *(in progress)*
+- **Bachelor in Computer Engineering**, National College of Engineering, Nepal *(2025)*
+
+### Languages
+
+English · Nepali · Hindi
